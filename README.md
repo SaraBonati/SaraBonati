@@ -1,4 +1,4 @@
-Hey there! My name is Sara, I am currently working as a Data Ops Engineer at Statista 🛠️
+Hey there! 👋 My name is Sara, I am currently working as a Data Engineer at Statista 👩🏻‍💻
 
 ### Previous work experience
 - Graduate Assistant @ Center for Humans and Machines (Max Planck Institute for Human Development)
