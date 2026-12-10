@@ -1,4 +1,5 @@
-Hey there! 👋 My name is Sara, I am currently working as a DevOps Engineer at Statista 👩🏻‍💻
+Hey there! 👋 
+My name is Sara, I am currently working as a DevOps Engineer at Statista 👩🏻‍💻
 
 ### Previous work experience
 - Data Engineer @ Statista
